@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="JobConfig" format=3]
+
+[ext_resource type="Script" path="res://scripts/config/job_config.gd" id="1_2r5ak"]
+
+[resource]
+script = ExtResource("1_2r5ak")
+move_mult = 0.9
+make_mult = 0.6
