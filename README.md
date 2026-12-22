@@ -6,6 +6,15 @@
 
 ![遊戲畫面](docs/screenshot-play.png)
 
+## 用瀏覽器玩（不用裝 Godot）
+
+儲存庫裡已經放了匯出好的網頁版（`web/` 資料夾）。
+
+- **Windows**：點兩下最上層的 **`啟動網頁版.bat`**，會自動開瀏覽器到 **http://127.0.0.1:8060/** 。玩完關掉黑色視窗即可。
+- **Mac／Linux**：在終端機執行 `python3 tools/serve.py`，網址一樣。
+
+伺服器只開在這台電腦自己（127.0.0.1），其他裝置連不到。更多細節（換連接埠、改完怎麼重新匯出）見 [HANDOFF.md](HANDOFF.md)。
+
 ---
 
 ## 第一次打開（約 5 分鐘）
@@ -81,6 +90,10 @@ scripts/
   world/art.gd           共用顏色、字型、小圖案
   ui/                    資訊列、對話卡片、提示、手機觸控
 data/                    可調整的數值（見上一節）
+web/                     匯出好的網頁版（由 Godot 匯出，不要手改）
+tools/serve.ps1          網頁版本機伺服器（Windows）；serve.py 給 Mac／Linux
+啟動網頁版.bat           點兩下啟動網頁版
+HANDOFF.md               交接說明（含地圖的詳細說明）
 ui/theme.tres            按鈕、對話框的外觀
 assets/fonts/            jf 粉圓字型（OFL 授權，見 OFL.txt）
 ```
